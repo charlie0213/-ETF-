@@ -1,21 +1,21 @@
 {
-  "trade_date": "2026-12-03",
-  "prev_date": "2026-11-27",
-  "generated_at": "2026-12-04 14:53:54 CST",
+  "trade_date": "2026-12-04",
+  "prev_date": "2026-12-03",
+  "generated_at": "2026-12-04 23:29:50 CST",
   "market_summary": {
-    "trade_date": "2026-12-03",
-    "taiex_close": 42043.09,
-    "taiex_change": 791.08,
-    "taiex_pct": 1.92,
-    "turnover_billion": 7798.95,
-    "foreign_net_billion": 363.21,
-    "trust_net_billion": 90.96,
-    "dealer_net_billion": 72.3,
-    "total_inst_billion": 526.47,
-    "foreign_streak_days": 1,
-    "foreign_streak_amount": 363.21,
+    "trade_date": "2026-12-04",
+    "taiex_close": 40963.46,
+    "taiex_change": -1079.63,
+    "taiex_pct": -2.57,
+    "turnover_billion": 8833.72,
+    "foreign_net_billion": -412.18,
+    "trust_net_billion": 74.05,
+    "dealer_net_billion": -49.21,
+    "total_inst_billion": -387.34,
+    "foreign_streak_days": -1,
+    "foreign_streak_amount": -412.18,
     "source": "TWSE 官方資料",
-    "updated_at": "2026-12-03 16:25:35"
+    "updated_at": "2026-12-04 23:28:28"
   },
   "trend_20d": [
     {
@@ -35,12 +35,18 @@
       "foreign_net_billion": 363.21,
       "trust_net_billion": 90.96,
       "taiex_close": 42043.09
+    },
+    {
+      "trade_date": "2026-12-04",
+      "foreign_net_billion": -412.18,
+      "trust_net_billion": 74.05,
+      "taiex_close": 40963.46
     }
   ],
   "etf_details": {
     "00400A": {
       "meta": {
-        "trade_date": "2026-12-03",
+        "trade_date": "2026-12-04",
         "etf_code": "00400A",
         "etf_name": "主動國泰動能高息",
         "nav": null,
@@ -49,14 +55,14 @@
         "status": "PENDING",
         "source": "官方網站",
         "error_msg": "今日資料尚未公布，排程持續輪詢中",
-        "updated_at": "2026-12-04 14:52:51"
+        "updated_at": "2026-12-04 23:28:29"
       },
       "changes": [],
       "note": "當日資料尚未完成更新，不進行出清判定"
     },
     "00401A": {
       "meta": {
-        "trade_date": "2026-12-03",
+        "trade_date": "2026-12-04",
         "etf_code": "00401A",
         "etf_name": "主動摩根台灣鑫收",
         "nav": null,
@@ -65,14 +71,14 @@
         "status": "PENDING",
         "source": "官方網站",
         "error_msg": "今日資料尚未公布，排程持續輪詢中",
-        "updated_at": "2026-12-04 14:52:51"
+        "updated_at": "2026-12-04 23:28:29"
       },
       "changes": [],
       "note": "當日資料尚未完成更新，不進行出清判定"
     },
     "00402A": {
       "meta": {
-        "trade_date": "2026-12-03",
+        "trade_date": "2026-12-04",
         "etf_code": "00402A",
         "etf_name": "主動安聯美國科技",
         "nav": null,
@@ -81,14 +87,14 @@
         "status": "PENDING",
         "source": "官方網站",
         "error_msg": "今日資料尚未公布，排程持續輪詢中",
-        "updated_at": "2026-12-04 14:52:51"
+        "updated_at": "2026-12-04 23:28:29"
       },
       "changes": [],
       "note": "當日資料尚未完成更新，不進行出清判定"
     },
     "00403A": {
       "meta": {
-        "trade_date": "2026-12-03",
+        "trade_date": "2026-12-04",
         "etf_code": "00403A",
         "etf_name": "主動元大台灣領航",
         "nav": null,
@@ -97,14 +103,14 @@
         "status": "PENDING",
         "source": "官方網站",
         "error_msg": "今日資料尚未公布，排程持續輪詢中",
-        "updated_at": "2026-12-04 14:52:51"
+        "updated_at": "2026-12-04 23:28:29"
       },
       "changes": [],
       "note": "當日資料尚未完成更新，不進行出清判定"
     },
     "00404A": {
       "meta": {
-        "trade_date": "2026-12-03",
+        "trade_date": "2026-12-04",
         "etf_code": "00404A",
         "etf_name": "主動聯博動能50",
         "nav": null,
@@ -113,14 +119,14 @@
         "status": "PENDING",
         "source": "官方網站",
         "error_msg": "今日資料尚未公布，排程持續輪詢中",
-        "updated_at": "2026-12-04 14:52:51"
+        "updated_at": "2026-12-04 23:28:29"
       },
       "changes": [],
       "note": "當日資料尚未完成更新，不進行出清判定"
     },
     "00405A": {
       "meta": {
-        "trade_date": "2026-12-03",
+        "trade_date": "2026-12-04",
         "etf_code": "00405A",
         "etf_name": "主動富邦台灣旗艦",
         "nav": null,
@@ -129,14 +135,14 @@
         "status": "PENDING",
         "source": "官方網站",
         "error_msg": "今日資料尚未公布，排程持續輪詢中",
-        "updated_at": "2026-12-04 14:52:51"
+        "updated_at": "2026-12-04 23:28:29"
       },
       "changes": [],
       "note": "當日資料尚未完成更新，不進行出清判定"
     },
     "00406A": {
       "meta": {
-        "trade_date": "2026-12-03",
+        "trade_date": "2026-12-04",
         "etf_code": "00406A",
         "etf_name": "主動國泰台灣動能",
         "nav": null,
@@ -145,14 +151,14 @@
         "status": "PENDING",
         "source": "官方網站",
         "error_msg": "今日資料尚未公布，排程持續輪詢中",
-        "updated_at": "2026-12-04 14:52:51"
+        "updated_at": "2026-12-04 23:28:29"
       },
       "changes": [],
       "note": "當日資料尚未完成更新，不進行出清判定"
     },
     "00407A": {
       "meta": {
-        "trade_date": "2026-12-03",
+        "trade_date": "2026-12-04",
         "etf_code": "00407A",
         "etf_name": "主動凱基台灣",
         "nav": null,
@@ -161,14 +167,14 @@
         "status": "PENDING",
         "source": "官方網站",
         "error_msg": "今日資料尚未公布，排程持續輪詢中",
-        "updated_at": "2026-12-04 14:52:51"
+        "updated_at": "2026-12-04 23:28:29"
       },
       "changes": [],
       "note": "當日資料尚未完成更新，不進行出清判定"
     },
     "00408A": {
       "meta": {
-        "trade_date": "2026-12-03",
+        "trade_date": "2026-12-04",
         "etf_code": "00408A",
         "etf_name": "主動第一金優股息",
         "nav": null,
@@ -177,14 +183,14 @@
         "status": "PENDING",
         "source": "官方網站",
         "error_msg": "今日資料尚未公布，排程持續輪詢中",
-        "updated_at": "2026-12-04 14:52:51"
+        "updated_at": "2026-12-04 23:28:29"
       },
       "changes": [],
       "note": "當日資料尚未完成更新，不進行出清判定"
     },
     "00409A": {
       "meta": {
-        "trade_date": "2026-12-03",
+        "trade_date": "2026-12-04",
         "etf_code": "00409A",
         "etf_name": "主動復華全球50",
         "nav": null,
@@ -193,14 +199,14 @@
         "status": "PENDING",
         "source": "官方網站",
         "error_msg": "今日資料尚未公布，排程持續輪詢中",
-        "updated_at": "2026-12-04 14:52:51"
+        "updated_at": "2026-12-04 23:28:29"
       },
       "changes": [],
       "note": "當日資料尚未完成更新，不進行出清判定"
     },
     "00410A": {
       "meta": {
-        "trade_date": "2026-12-03",
+        "trade_date": "2026-12-04",
         "etf_code": "00410A",
         "etf_name": "主動永豐科技趨勢",
         "nav": null,
@@ -209,14 +215,14 @@
         "status": "PENDING",
         "source": "官方網站",
         "error_msg": "今日資料尚未公布，排程持續輪詢中",
-        "updated_at": "2026-12-04 14:52:51"
+        "updated_at": "2026-12-04 23:28:29"
       },
       "changes": [],
       "note": "當日資料尚未完成更新，不進行出清判定"
     },
     "00412A": {
       "meta": {
-        "trade_date": "2026-12-03",
+        "trade_date": "2026-12-04",
         "etf_code": "00412A",
         "etf_name": "主動安聯亞半導體",
         "nav": null,
@@ -225,14 +231,14 @@
         "status": "PENDING",
         "source": "官方網站",
         "error_msg": "今日資料尚未公布，排程持續輪詢中",
-        "updated_at": "2026-12-04 14:52:51"
+        "updated_at": "2026-12-04 23:28:29"
       },
       "changes": [],
       "note": "當日資料尚未完成更新，不進行出清判定"
     },
     "00413A": {
       "meta": {
-        "trade_date": "2026-12-03",
+        "trade_date": "2026-12-04",
         "etf_code": "00413A",
         "etf_name": "主動玉山關鍵科技",
         "nav": null,
@@ -241,14 +247,14 @@
         "status": "PENDING",
         "source": "官方網站",
         "error_msg": "今日資料尚未公布，排程持續輪詢中",
-        "updated_at": "2026-12-04 14:52:51"
+        "updated_at": "2026-12-04 23:28:29"
       },
       "changes": [],
       "note": "當日資料尚未完成更新，不進行出清判定"
     },
     "00415A": {
       "meta": {
-        "trade_date": "2026-12-03",
+        "trade_date": "2026-12-04",
         "etf_code": "00415A",
         "etf_name": "主動群益核心50",
         "nav": null,
@@ -257,14 +263,14 @@
         "status": "PENDING",
         "source": "官方網站",
         "error_msg": "今日資料尚未公布，排程持續輪詢中",
-        "updated_at": "2026-12-04 14:52:51"
+        "updated_at": "2026-12-04 23:28:29"
       },
       "changes": [],
       "note": "當日資料尚未完成更新，不進行出清判定"
     },
     "00416A": {
       "meta": {
-        "trade_date": "2026-12-03",
+        "trade_date": "2026-12-04",
         "etf_code": "00416A",
         "etf_name": "主動台新臺灣中小",
         "nav": null,
@@ -273,14 +279,14 @@
         "status": "PENDING",
         "source": "官方網站",
         "error_msg": "今日資料尚未公布，排程持續輪詢中",
-        "updated_at": "2026-12-04 14:52:51"
+        "updated_at": "2026-12-04 23:28:29"
       },
       "changes": [],
       "note": "當日資料尚未完成更新，不進行出清判定"
     },
     "00418A": {
       "meta": {
-        "trade_date": "2026-12-03",
+        "trade_date": "2026-12-04",
         "etf_code": "00418A",
         "etf_name": "主動復華台灣新星",
         "nav": null,
@@ -289,14 +295,14 @@
         "status": "PENDING",
         "source": "官方網站",
         "error_msg": "今日資料尚未公布，排程持續輪詢中",
-        "updated_at": "2026-12-04 14:52:51"
+        "updated_at": "2026-12-04 23:28:29"
       },
       "changes": [],
       "note": "當日資料尚未完成更新，不進行出清判定"
     },
     "00419A": {
       "meta": {
-        "trade_date": "2026-12-03",
+        "trade_date": "2026-12-04",
         "etf_code": "00419A",
         "etf_name": "主動施羅德AI台股",
         "nav": null,
@@ -305,14 +311,14 @@
         "status": "PENDING",
         "source": "官方網站",
         "error_msg": "今日資料尚未公布，排程持續輪詢中",
-        "updated_at": "2026-12-04 14:52:51"
+        "updated_at": "2026-12-04 23:28:29"
       },
       "changes": [],
       "note": "當日資料尚未完成更新，不進行出清判定"
     },
     "00420A": {
       "meta": {
-        "trade_date": "2026-12-03",
+        "trade_date": "2026-12-04",
         "etf_code": "00420A",
         "etf_name": "主動野村亞洲科技",
         "nav": null,
@@ -321,14 +327,14 @@
         "status": "PENDING",
         "source": "官方網站",
         "error_msg": "今日資料尚未公布，排程持續輪詢中",
-        "updated_at": "2026-12-04 14:52:51"
+        "updated_at": "2026-12-04 23:28:29"
       },
       "changes": [],
       "note": "當日資料尚未完成更新，不進行出清判定"
     },
     "00980A": {
       "meta": {
-        "trade_date": "2026-12-03",
+        "trade_date": "2026-12-04",
         "etf_code": "00980A",
         "etf_name": "主動野村臺灣優選",
         "nav": null,
@@ -337,14 +343,14 @@
         "status": "PENDING",
         "source": "官方網站",
         "error_msg": "今日資料尚未公布，排程持續輪詢中",
-        "updated_at": "2026-12-04 14:52:51"
+        "updated_at": "2026-12-04 23:28:29"
       },
       "changes": [],
       "note": "當日資料尚未完成更新，不進行出清判定"
     },
     "00981A": {
       "meta": {
-        "trade_date": "2026-12-03",
+        "trade_date": "2026-12-04",
         "etf_code": "00981A",
         "etf_name": "主動統一台股增長",
         "nav": null,
@@ -353,14 +359,14 @@
         "status": "PENDING",
         "source": "官方網站",
         "error_msg": "今日資料尚未公布，排程持續輪詢中",
-        "updated_at": "2026-12-04 14:52:51"
+        "updated_at": "2026-12-04 23:28:29"
       },
       "changes": [],
       "note": "當日資料尚未完成更新，不進行出清判定"
     },
     "00982A": {
       "meta": {
-        "trade_date": "2026-12-03",
+        "trade_date": "2026-12-04",
         "etf_code": "00982A",
         "etf_name": "主動群益台灣強棒",
         "nav": null,
@@ -369,14 +375,14 @@
         "status": "PENDING",
         "source": "官方網站",
         "error_msg": "今日資料尚未公布，排程持續輪詢中",
-        "updated_at": "2026-12-04 14:52:51"
+        "updated_at": "2026-12-04 23:28:29"
       },
       "changes": [],
       "note": "當日資料尚未完成更新，不進行出清判定"
     },
     "00983A": {
       "meta": {
-        "trade_date": "2026-12-03",
+        "trade_date": "2026-12-04",
         "etf_code": "00983A",
         "etf_name": "主動中信ARK創新",
         "nav": null,
@@ -385,14 +391,14 @@
         "status": "PENDING",
         "source": "官方網站",
         "error_msg": "今日資料尚未公布，排程持續輪詢中",
-        "updated_at": "2026-12-04 14:52:51"
+        "updated_at": "2026-12-04 23:28:29"
       },
       "changes": [],
       "note": "當日資料尚未完成更新，不進行出清判定"
     },
     "00984A": {
       "meta": {
-        "trade_date": "2026-12-03",
+        "trade_date": "2026-12-04",
         "etf_code": "00984A",
         "etf_name": "主動安聯台灣高息",
         "nav": null,
@@ -401,14 +407,14 @@
         "status": "PENDING",
         "source": "官方網站",
         "error_msg": "今日資料尚未公布，排程持續輪詢中",
-        "updated_at": "2026-12-04 14:52:51"
+        "updated_at": "2026-12-04 23:28:29"
       },
       "changes": [],
       "note": "當日資料尚未完成更新，不進行出清判定"
     },
     "00985A": {
       "meta": {
-        "trade_date": "2026-12-03",
+        "trade_date": "2026-12-04",
         "etf_code": "00985A",
         "etf_name": "主動野村台灣50",
         "nav": null,
@@ -417,14 +423,14 @@
         "status": "PENDING",
         "source": "官方網站",
         "error_msg": "今日資料尚未公布，排程持續輪詢中",
-        "updated_at": "2026-12-04 14:52:51"
+        "updated_at": "2026-12-04 23:28:29"
       },
       "changes": [],
       "note": "當日資料尚未完成更新，不進行出清判定"
     },
     "00986A": {
       "meta": {
-        "trade_date": "2026-12-03",
+        "trade_date": "2026-12-04",
         "etf_code": "00986A",
         "etf_name": "主動台新龍頭成長",
         "nav": null,
@@ -433,14 +439,14 @@
         "status": "PENDING",
         "source": "官方網站",
         "error_msg": "今日資料尚未公布，排程持續輪詢中",
-        "updated_at": "2026-12-04 14:52:51"
+        "updated_at": "2026-12-04 23:28:29"
       },
       "changes": [],
       "note": "當日資料尚未完成更新，不進行出清判定"
     },
     "00987A": {
       "meta": {
-        "trade_date": "2026-12-03",
+        "trade_date": "2026-12-04",
         "etf_code": "00987A",
         "etf_name": "主動台新優勢成長",
         "nav": null,
@@ -449,14 +455,14 @@
         "status": "PENDING",
         "source": "官方網站",
         "error_msg": "今日資料尚未公布，排程持續輪詢中",
-        "updated_at": "2026-12-04 14:52:51"
+        "updated_at": "2026-12-04 23:28:29"
       },
       "changes": [],
       "note": "當日資料尚未完成更新，不進行出清判定"
     },
     "00988A": {
       "meta": {
-        "trade_date": "2026-12-03",
+        "trade_date": "2026-12-04",
         "etf_code": "00988A",
         "etf_name": "主動統一全球創新",
         "nav": null,
@@ -465,14 +471,14 @@
         "status": "PENDING",
         "source": "官方網站",
         "error_msg": "今日資料尚未公布，排程持續輪詢中",
-        "updated_at": "2026-12-04 14:52:51"
+        "updated_at": "2026-12-04 23:28:29"
       },
       "changes": [],
       "note": "當日資料尚未完成更新，不進行出清判定"
     },
     "00989A": {
       "meta": {
-        "trade_date": "2026-12-03",
+        "trade_date": "2026-12-04",
         "etf_code": "00989A",
         "etf_name": "主動摩根美國科技",
         "nav": null,
@@ -481,14 +487,14 @@
         "status": "PENDING",
         "source": "官方網站",
         "error_msg": "今日資料尚未公布，排程持續輪詢中",
-        "updated_at": "2026-12-04 14:52:51"
+        "updated_at": "2026-12-04 23:28:29"
       },
       "changes": [],
       "note": "當日資料尚未完成更新，不進行出清判定"
     },
     "00990A": {
       "meta": {
-        "trade_date": "2026-12-03",
+        "trade_date": "2026-12-04",
         "etf_code": "00990A",
         "etf_name": "主動元大AI新經濟",
         "nav": null,
@@ -497,14 +503,14 @@
         "status": "PENDING",
         "source": "官方網站",
         "error_msg": "今日資料尚未公布，排程持續輪詢中",
-        "updated_at": "2026-12-04 14:52:51"
+        "updated_at": "2026-12-04 23:28:29"
       },
       "changes": [],
       "note": "當日資料尚未完成更新，不進行出清判定"
     },
     "00991A": {
       "meta": {
-        "trade_date": "2026-12-03",
+        "trade_date": "2026-12-04",
         "etf_code": "00991A",
         "etf_name": "主動復華未來50",
         "nav": null,
@@ -513,14 +519,14 @@
         "status": "PENDING",
         "source": "官方網站",
         "error_msg": "今日資料尚未公布，排程持續輪詢中",
-        "updated_at": "2026-12-04 14:52:51"
+        "updated_at": "2026-12-04 23:28:29"
       },
       "changes": [],
       "note": "當日資料尚未完成更新，不進行出清判定"
     },
     "00992A": {
       "meta": {
-        "trade_date": "2026-12-03",
+        "trade_date": "2026-12-04",
         "etf_code": "00992A",
         "etf_name": "主動群益科技創新",
         "nav": null,
@@ -529,14 +535,14 @@
         "status": "PENDING",
         "source": "官方網站",
         "error_msg": "今日資料尚未公布，排程持續輪詢中",
-        "updated_at": "2026-12-04 14:52:51"
+        "updated_at": "2026-12-04 23:28:29"
       },
       "changes": [],
       "note": "當日資料尚未完成更新，不進行出清判定"
     },
     "00993A": {
       "meta": {
-        "trade_date": "2026-12-03",
+        "trade_date": "2026-12-04",
         "etf_code": "00993A",
         "etf_name": "主動安聯台灣成長",
         "nav": null,
@@ -545,14 +551,14 @@
         "status": "PENDING",
         "source": "官方網站",
         "error_msg": "今日資料尚未公布，排程持續輪詢中",
-        "updated_at": "2026-12-04 14:52:51"
+        "updated_at": "2026-12-04 23:28:29"
       },
       "changes": [],
       "note": "當日資料尚未完成更新，不進行出清判定"
     },
     "00994A": {
       "meta": {
-        "trade_date": "2026-12-03",
+        "trade_date": "2026-12-04",
         "etf_code": "00994A",
         "etf_name": "主動第一金台股優",
         "nav": null,
@@ -561,14 +567,14 @@
         "status": "PENDING",
         "source": "官方網站",
         "error_msg": "今日資料尚未公布，排程持續輪詢中",
-        "updated_at": "2026-12-04 14:52:51"
+        "updated_at": "2026-12-04 23:28:29"
       },
       "changes": [],
       "note": "當日資料尚未完成更新，不進行出清判定"
     },
     "00995A": {
       "meta": {
-        "trade_date": "2026-12-03",
+        "trade_date": "2026-12-04",
         "etf_code": "00995A",
         "etf_name": "主動中信台灣卓越",
         "nav": null,
@@ -577,14 +583,14 @@
         "status": "PENDING",
         "source": "官方網站",
         "error_msg": "今日資料尚未公布，排程持續輪詢中",
-        "updated_at": "2026-12-04 14:52:51"
+        "updated_at": "2026-12-04 23:28:29"
       },
       "changes": [],
       "note": "當日資料尚未完成更新，不進行出清判定"
     },
     "00996A": {
       "meta": {
-        "trade_date": "2026-12-03",
+        "trade_date": "2026-12-04",
         "etf_code": "00996A",
         "etf_name": "主動兆豐台灣豐收",
         "nav": null,
@@ -593,14 +599,14 @@
         "status": "PENDING",
         "source": "官方網站",
         "error_msg": "今日資料尚未公布，排程持續輪詢中",
-        "updated_at": "2026-12-04 14:52:51"
+        "updated_at": "2026-12-04 23:28:29"
       },
       "changes": [],
       "note": "當日資料尚未完成更新，不進行出清判定"
     },
     "00997A": {
       "meta": {
-        "trade_date": "2026-12-03",
+        "trade_date": "2026-12-04",
         "etf_code": "00997A",
         "etf_name": "主動群益美國增長",
         "nav": null,
@@ -609,14 +615,14 @@
         "status": "PENDING",
         "source": "官方網站",
         "error_msg": "今日資料尚未公布，排程持續輪詢中",
-        "updated_at": "2026-12-04 14:52:51"
+        "updated_at": "2026-12-04 23:28:29"
       },
       "changes": [],
       "note": "當日資料尚未完成更新，不進行出清判定"
     },
     "00999A": {
       "meta": {
-        "trade_date": "2026-12-03",
+        "trade_date": "2026-12-04",
         "etf_code": "00999A",
         "etf_name": "主動野村臺灣高息",
         "nav": null,
@@ -625,7 +631,7 @@
         "status": "PENDING",
         "source": "官方網站",
         "error_msg": "今日資料尚未公布，排程持續輪詢中",
-        "updated_at": "2026-12-04 14:52:51"
+        "updated_at": "2026-12-04 23:28:29"
       },
       "changes": [],
       "note": "當日資料尚未完成更新，不進行出清判定"
@@ -644,166 +650,166 @@
   "sector_flow": [],
   "foreign_top10_buy": [
     {
-      "stock_code": "00406A",
-      "stock_name": "主動中信台灣收益",
-      "net_lots": 260376,
-      "close_price": 7.21,
-      "price_change": 0.35,
-      "pct_change": 5.1
+      "stock_code": "00991A",
+      "stock_name": "主動復華未來50",
+      "net_lots": 68143,
+      "close_price": 13.3,
+      "price_change": -0.58,
+      "pct_change": -4.18
     },
     {
       "stock_code": "00981A",
       "stock_name": "主動統一台股增長",
-      "net_lots": 77209,
-      "close_price": 24.15,
-      "price_change": 1.25,
-      "pct_change": 5.46
-    },
-    {
-      "stock_code": "00403A",
-      "stock_name": "主動統一升級50",
-      "net_lots": 57878,
-      "close_price": 8.71,
-      "price_change": 0.39,
-      "pct_change": 4.69
-    },
-    {
-      "stock_code": "009828",
-      "stock_name": "中信台日韓PCB",
-      "net_lots": 26206,
-      "close_price": 7.9,
-      "price_change": 0.49,
-      "pct_change": 6.61
+      "net_lots": 56735,
+      "close_price": 23.13,
+      "price_change": -1.02,
+      "pct_change": -4.22
     },
     {
       "stock_code": "00631L",
       "stock_name": "元大台灣50正2",
-      "net_lots": 24454,
-      "close_price": 29.02,
-      "price_change": 1.08,
-      "pct_change": 3.87
+      "net_lots": 21682,
+      "close_price": 27.38,
+      "price_change": -1.64,
+      "pct_change": -5.65
     },
     {
-      "stock_code": "2882",
-      "stock_name": "國泰金",
-      "net_lots": 24356,
-      "close_price": 100.5,
-      "price_change": -1.5,
-      "pct_change": -1.47
+      "stock_code": "2412",
+      "stock_name": "中華電",
+      "net_lots": 9900,
+      "close_price": 161.0,
+      "price_change": 1.5,
+      "pct_change": 0.94
     },
     {
-      "stock_code": "00400A",
-      "stock_name": "主動國泰動能高息",
-      "net_lots": 20735,
-      "close_price": 12.32,
-      "price_change": 0.61,
-      "pct_change": 5.21
+      "stock_code": "00403A",
+      "stock_name": "主動統一升級50",
+      "net_lots": 7955,
+      "close_price": 8.43,
+      "price_change": -0.28,
+      "pct_change": -3.21
     },
     {
-      "stock_code": "2409",
-      "stock_name": "友達",
-      "net_lots": 19602,
-      "close_price": 26.8,
-      "price_change": 0.9,
-      "pct_change": 3.47
-    },
-    {
-      "stock_code": "2887",
-      "stock_name": "台新新光金",
-      "net_lots": 16254,
-      "close_price": 33.85,
-      "price_change": -0.05,
-      "pct_change": -0.15
-    },
-    {
-      "stock_code": "00405A",
-      "stock_name": "主動富邦台灣龍耀",
-      "net_lots": 15253,
-      "close_price": 7.13,
-      "price_change": 0.36,
-      "pct_change": 5.32
-    }
-  ],
-  "foreign_top10_sell": [
-    {
-      "stock_code": "2892",
-      "stock_name": "第一金",
-      "net_lots": -49157,
-      "close_price": 37.9,
-      "price_change": 0.0,
-      "pct_change": 0.0
-    },
-    {
-      "stock_code": "2890",
-      "stock_name": "永豐金",
-      "net_lots": -34385,
-      "close_price": 39.0,
+      "stock_code": "3045",
+      "stock_name": "台灣大",
+      "net_lots": 6552,
+      "close_price": 122.0,
       "price_change": 1.0,
-      "pct_change": 2.63
-    },
-    {
-      "stock_code": "2886",
-      "stock_name": "兆豐金",
-      "net_lots": -20099,
-      "close_price": 48.0,
-      "price_change": -1.0,
-      "pct_change": -2.04
-    },
-    {
-      "stock_code": "1802",
-      "stock_name": "台玻",
-      "net_lots": -12271,
-      "close_price": 68.7,
-      "price_change": 2.6,
-      "pct_change": 3.93
-    },
-    {
-      "stock_code": "2610",
-      "stock_name": "華航",
-      "net_lots": -11761,
-      "close_price": 21.65,
-      "price_change": -0.2,
-      "pct_change": -0.92
-    },
-    {
-      "stock_code": "6282",
-      "stock_name": "康舒",
-      "net_lots": -8031,
-      "close_price": 36.9,
-      "price_change": -1.2,
-      "pct_change": -3.15
+      "pct_change": 0.83
     },
     {
       "stock_code": "2884",
       "stock_name": "玉山金",
-      "net_lots": -7579,
-      "close_price": 39.1,
-      "price_change": 0.0,
-      "pct_change": 0.0
+      "net_lots": 5676,
+      "close_price": 39.8,
+      "price_change": 0.7,
+      "pct_change": 1.79
     },
     {
-      "stock_code": "2881",
-      "stock_name": "富邦金",
-      "net_lots": -7380,
-      "close_price": 136.0,
-      "price_change": -2.0,
-      "pct_change": -1.45
+      "stock_code": "3715",
+      "stock_name": "定穎投控",
+      "net_lots": 5545,
+      "close_price": 160.0,
+      "price_change": -12.0,
+      "pct_change": -6.98
     },
     {
-      "stock_code": "4916",
-      "stock_name": "事欣科",
-      "net_lots": -7226,
-      "close_price": 112.5,
-      "price_change": 3.5,
-      "pct_change": 3.21
+      "stock_code": "00712",
+      "stock_name": "復華富時不動產",
+      "net_lots": 5271,
+      "close_price": 6.7,
+      "price_change": 0.02,
+      "pct_change": 0.3
     },
     {
-      "stock_code": "2324",
-      "stock_name": "仁寶",
-      "net_lots": -6612,
-      "close_price": 26.85,
-      "price_change": 0.65,
-      "pct_change": 2.48
+      "stock_code": "009829",
+      "stock_name": "大華韓國KOSPI50",
+      "net_lots": 3809,
+      "close_price": 8.65,
+      "price_change": -0.4,
+      "pct_change": -4.42
+    }
+  ],
+  "foreign_top10_sell": [
+    {
+      "stock_code": "00406A",
+      "stock_name": "主動中信台灣收益",
+      "net_lots": -121321,
+      "close_price": 6.99,
+      "price_change": -0.22,
+      "pct_change": -3.05
+    },
+    {
+      "stock_code": "2892",
+      "stock_name": "第一金",
+      "net_lots": -41017,
+      "close_price": 38.0,
+      "price_change": 0.1,
+      "pct_change": 0.26
+    },
+    {
+      "stock_code": "00919",
+      "stock_name": "群益台灣精選高息",
+      "net_lots": -36199,
+      "close_price": 28.05,
+      "price_change": -0.6,
+      "pct_change": -2.09
+    },
+    {
+      "stock_code": "00992A",
+      "stock_name": "主動群益科技創新",
+      "net_lots": -24430,
+      "close_price": 13.56,
+      "price_change": -0.63,
+      "pct_change": -4.44
+    },
+    {
+      "stock_code": "2890",
+      "stock_name": "永豐金",
+      "net_lots": -19001,
+      "close_price": 40.0,
+      "price_change": 1.0,
+      "pct_change": 2.56
+    },
+    {
+      "stock_code": "2409",
+      "stock_name": "友達",
+      "net_lots": -18344,
+      "close_price": 26.0,
+      "price_change": -0.8,
+      "pct_change": -2.99
+    },
+    {
+      "stock_code": "3481",
+      "stock_name": "群創",
+      "net_lots": -17242,
+      "close_price": 35.75,
+      "price_change": -1.25,
+      "pct_change": -3.38
+    },
+    {
+      "stock_code": "2883",
+      "stock_name": "凱基金",
+      "net_lots": -16420,
+      "close_price": 29.65,
+      "price_change": -0.65,
+      "pct_change": -2.15
+    },
+    {
+      "stock_code": "0050",
+      "stock_name": "元大台灣50",
+      "net_lots": -14956,
+      "close_price": 96.4,
+      "price_change": -2.8,
+      "pct_change": -2.82
+    },
+    {
+      "stock_code": "009816",
+      "stock_name": "凱基台灣TOP50",
+      "net_lots": -13811,
+      "close_price": 14.15,
+      "price_change": -0.37,
+      "pct_change": -2.55
     }
   ],
   "cross_analysis": {
@@ -814,29 +820,29 @@
     "active_etf_foreign": [
       {
         "etf_code": "00981A",
-        "foreign_net_lots": 77209
+        "foreign_net_lots": 56735
       },
       {
         "etf_code": "00980A",
-        "foreign_net_lots": 3107
+        "foreign_net_lots": -2643
       },
       {
         "etf_code": "00982A",
-        "foreign_net_lots": 6886
+        "foreign_net_lots": -8781
       },
       {
         "etf_code": "00991A",
-        "foreign_net_lots": 11929
+        "foreign_net_lots": 68143
       },
       {
         "etf_code": "00403A",
-        "foreign_net_lots": 57878
+        "foreign_net_lots": 7955
       },
       {
         "etf_code": "0050",
-        "foreign_net_lots": 14722
+        "foreign_net_lots": -14956
       }
     ]
   },
-  "daily_report_markdown": "# 台股主動型 ETF 與外資籌碼日報（2026-12-03）\n> 產出時間：2026-12-04 14:53:54 (Asia/Taipei)｜資料口徑：TWSE 官方數據與各投信完整投資組合\n\n## 1. 今日台股大盤與三大法人摘要（已確認事實）\n- **加權指數**：42043.09 點（漲跌 +791.08 點 / +1.92%），成交金額 **7798.95 億元**\n- **外資（不含自營商）**：**+363.21 億元**（連續 1 日，累計 +363.21 億元）\n- **投信**：**+90.96 億元**｜**自營商**：**+72.30 億元**｜**三大法人合計**：**+526.47 億元**\n\n## 2. 00981A 主動統一台股增長 完整持股異動\n- ⚠️ 00981A 今日資料狀態：PENDING，系統持續自動輪詢補抓中。\n\n## 3. 主動型 ETF 整體加減碼排行榜（估算金額前 5 名）\n- **合計加碼金額前 5**：無\n- **合計減碼金額前 5**：無\n\n## 4. 外資與主動型 ETF 交叉分析（推論與比對）\n- **土洋同買（外資買超且主動ETF加碼）**：無顯著重疊\n- **土洋對作（外資賣超但主動ETF逆勢加碼）**：無顯著重疊\n- **備註**：外資買進主動型 ETF 受益憑證屬於次級市場交易，不等同基金經理人直接買進成分股。\n\n## 5. 尚未更新或待確認資料\n- 尚未公布當日完整持股之 ETF：00400A, 00401A, 00402A, 00403A, 00404A, 00405A, 00406A, 00407A, 00408A, 00409A, 00410A, 00412A, 00413A, 00415A, 00416A, 00418A, 00419A, 00420A, 00980A, 00981A, 00982A, 00983A, 00984A, 00985A, 00986A, 00987A, 00988A, 00989A, 00990A, 00991A, 00992A, 00993A, 00994A, 00995A, 00996A, 00997A, 00999A（排程將於 23:00 前每 15 分鐘自動補抓並更新本報告）。"
+  "daily_report_markdown": "# 台股主動型 ETF 與外資籌碼日報（2026-12-04）\n> 產出時間：2026-12-04 23:29:50 (Asia/Taipei)｜資料口徑：TWSE 官方數據與各投信完整投資組合\n\n## 1. 今日台股大盤與三大法人摘要（已確認事實）\n- **加權指數**：40963.46 點（漲跌 -1079.63 點 / -2.57%），成交金額 **8833.72 億元**\n- **外資（不含自營商）**：**-412.18 億元**（連續 -1 日，累計 -412.18 億元）\n- **投信**：**+74.05 億元**｜**自營商**：**-49.21 億元**｜**三大法人合計**：**-387.34 億元**\n\n## 2. 00981A 主動統一台股增長 完整持股異動\n- ⚠️ 00981A 今日資料狀態：PENDING，系統持續自動輪詢補抓中。\n\n## 3. 主動型 ETF 整體加減碼排行榜（估算金額前 5 名）\n- **合計加碼金額前 5**：無\n- **合計減碼金額前 5**：無\n\n## 4. 外資與主動型 ETF 交叉分析（推論與比對）\n- **土洋同買（外資買超且主動ETF加碼）**：無顯著重疊\n- **土洋對作（外資賣超但主動ETF逆勢加碼）**：無顯著重疊\n- **備註**：外資買進主動型 ETF 受益憑證屬於次級市場交易，不等同基金經理人直接買進成分股。\n\n## 5. 尚未更新或待確認資料\n- 尚未公布當日完整持股之 ETF：00400A, 00401A, 00402A, 00403A, 00404A, 00405A, 00406A, 00407A, 00408A, 00409A, 00410A, 00412A, 00413A, 00415A, 00416A, 00418A, 00419A, 00420A, 00980A, 00981A, 00982A, 00983A, 00984A, 00985A, 00986A, 00987A, 00988A, 00989A, 00990A, 00991A, 00992A, 00993A, 00994A, 00995A, 00996A, 00997A, 00999A（排程將於 23:00 前每 15 分鐘自動補抓並更新本報告）。"
 }
